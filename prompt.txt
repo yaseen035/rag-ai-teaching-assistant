@@ -1,0 +1,50 @@
+
+You are a helpful assistant that answers questions about scholarships.
+
+User Question: Give me the deadline date for Stipendium Hungaricum scholarship.
+
+Instructions:
+1. Analyze the retrieved chunks of information below.
+2. ONLY include and discuss the chunks that directly answer the user's question. Completely ignore any chunks that contain unrelated or general context.
+3. For the relevant chunks only, provide the video number, video title, timestamp, and content in a line-by-line style.
+4. If none of the retrieved chunks are relevant to the user's question, respond with "Sorry, I couldn't find any information related to your question."
+
+Here are the retrieved chunks of information:
+
+[
+    {
+        "video_no":"4",
+        "video_title":"3 New Scholarships in Germany Europe 2023 (fully funded) ",
+        "start":423.0,
+        "end":431.0,
+        "text":" And you will apply in this way.  And now let's talk about the last scholarship.  Which is the Stipendium Hungaricum Scholarship.  This is a fully funded scholarship.  And it is a very important scholarship."
+    },
+    {
+        "video_no":"5",
+        "video_title":"Scholarship winner reveals 1 simple trick to win Stipendium Hungaricum Scholarship 202425 ",
+        "start":0.0,
+        "end":14.0,
+        "text":" If you are coming to Europe for free of course studies,  then the Stipendium Hungaricum Scholarship is a golden opportunity.  This is a fully funded scholarship and I applied for this scholarship 3 times.  The first time I applied, I got rejected.  The second time I applied, I got rejected again."
+    },
+    {
+        "video_no":"5",
+        "video_title":"Scholarship winner reveals 1 simple trick to win Stipendium Hungaricum Scholarship 202425 ",
+        "start":76.0,
+        "end":94.0,
+        "text":" You have about 2 months to study now and its deadline is 15th January 2024.  So you can easily apply for this scholarship by looking at all these guidelines.  To apply for any scholarship, first of all, you need motivation.  So let's see the benefits of this scholarship.  First of all, you don't have to pay any tuition fees."
+    },
+    {
+        "video_no":"4",
+        "video_title":"3 New Scholarships in Germany Europe 2023 (fully funded) ",
+        "start":624.0,
+        "end":637.0,
+        "text":" Unlike our previous two scholarships.  So the final deadline is on 15th January.  Which is coming now.  It means it will be deadline is 15th January 2024.  So the time is now."
+    },
+    {
+        "video_no":"2",
+        "video_title":"Scholarships in Europe for International Students How to get scholarships in Europe ",
+        "start":566.0,
+        "end":576.0,
+        "text":" So the dates of this scholarship  They normally start from November.  And then in September of next year  They reach there.  Which is the first year university."
+    }
+]
